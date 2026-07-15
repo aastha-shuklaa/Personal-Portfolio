@@ -39,12 +39,12 @@ This portfolio showcases my skills, projects, certifications, education, leaders
 
 ## 📬 Contact :-
 
-📧 Email: shuklaaasthashukla25@gmail.com
+📧 Email : shuklaaasthashukla25@gmail.com
 
-💼 LinkedIn:
+💼 LinkedIn :
 https://www.linkedin.com/in/astha-shukla-18528836a
 
-💻 GitHub:
+💻 GitHub :
 https://github.com/aastha-shuklaa
 
 
